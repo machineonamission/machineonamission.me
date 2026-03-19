@@ -1,0 +1,37 @@
+/* fallback */
+@font-face {
+    font-family: 'Material Symbols Rounded';
+    font-style: normal;
+    font-weight: 100 700;
+    src: url(./MaterialSymbolsRounded.woff2) format('woff2');
+}
+
+.material-symbols-rounded {
+    font-family: 'Material Symbols Rounded';
+    font-weight: normal;
+    font-style: normal;
+    /*font-size: 24px;*/
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+
+    /*ripped straight from fontawesome*/
+    display: inline-block;
+    position: relative;
+    height: 1em;
+    vertical-align: -.125em;
+
+    user-select: none;
+}
+
+.material-symbols-rounded {
+    font-optical-sizing: auto;
+    font-variation-settings: 'FILL' 1,
+    'wght' 700,
+    'GRAD' 0
+}

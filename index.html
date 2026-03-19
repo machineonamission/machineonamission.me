@@ -14,7 +14,8 @@ head: |
 prepend: |
     <canvas id="animation"></canvas>
     <button id="pauseanimation" type="button" class="btn btn-dark"><img src='assets/pause.svg' class='icon'
-                                                                        alt="⏸️"/> Pause Animation</button>
+                                                                        alt="⏸️"/> Pause Animation
+    </button>
 ---
 
 <noscript>
@@ -36,26 +37,34 @@ prepend: |
                 <span class="sparkle">✨</span>Melody!<span class="sparkle">✨</span>
             </span></h1>
         <h2>And <a href="https://youtube.com/clip/UgkxYlVq0o7Ku2XtPGDA-6AnKB9laHotQymM" class="cool-link">
-            I'm a <b class="moamsans">Machine on a Mission!</b></a>
+                I'm a <b class="moamsans">Machine on a Mission!</b></a>
         </h2>
     </div>
 </div>
 <div class="grid-container">
     {% for item in site.data.me %}
-        {% if item.link %}
-            <a href="{{ item.link }}" class="grid-item glass afix">
-                <div class="link-icon"><img src="assets/link.svg" alt="🔗"></div>
+{% if item.link %}
+    <a href="{{ item.link }}" class="grid-item glass afix">
+        <div class="link-icon"><img src="assets/link.svg" alt="🔗"></div>
         {% else %}
-            <div class="grid-item glass">
-        {% endif %}
-                <h3 class="moamsans"><img src="{{ item.image_url }}" alt="{{ item.image_alt }}"> {{ item.title }}</h3>
-                <p>{{ item.content }}</p>
-        {% if item.link %}
-            </a>
-        {% else %}
-            </div>
-        {% endif %}
-    {% endfor %}
+        <div class="grid-item glass">
+            {% endif %}
+            <h3 class="moamsans">
+                {% if item.icon %}
+                    {% include icon.liquid name=item.icon %}
+                {% else %}
+                    <img src="{{ item.image_url }}" alt="{{ item.image_alt }}">
+                {% endif %}
+                {{ item.title }}
+            </h3>
+            <p>{{ item.content }}</p>
+            {% if item.link %}
+        </div>
+    </a>
+    {% else %}
+</div>
+{% endif %}
+{% endfor %}
 </div>
 <div class="text-center">
     <div class="glass d-inline-block text-center px-4 py-2">
@@ -64,18 +73,26 @@ prepend: |
 </div>
 <div class="grid-container">
     {% for item in site.data.projects %}
-        {% if item.link %}
-            <a href="{{ item.link }}" class="grid-item glass afix">
-                <div class="link-icon"><img src="assets/link.svg" alt="🔗"></div>
+{% if item.link %}
+    <a href="{{ item.link }}" class="grid-item glass afix">
+        <div class="link-icon"><img src="assets/link.svg" alt="🔗"></div>
         {% else %}
-            <div class="grid-item glass">
-        {% endif %}
-                <h3 class="moamsans"><img src="{{ item.image_url }}" alt="{{ item.image_alt }}"> {{ item.title }}</h3>
-                <p>{{ item.content }}</p>
-        {% if item.link %}
-            </a>
-        {% else %}
-            </div>
-        {% endif %}
-    {% endfor %}
+        <div class="grid-item glass">
+            {% endif %}
+            <h3 class="moamsans">
+                {% if item.icon %}
+                    {% include icon.liquid name=item.icon %}
+                {% else %}
+                    <img src="{{ item.image_url }}" alt="{{ item.image_alt }}">
+                {% endif %}
+                {{ item.title }}
+            </h3>
+            <p>{{ item.content }}</p>
+            {% if item.link %}
+        </div>
+    </a>
+    {% else %}
+</div>
+    {% endif %}
+{% endfor %}
 </div>
