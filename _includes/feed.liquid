@@ -1,0 +1,22 @@
+{% for item in include.items %}
+    {% if item.link %}
+        <a href="{{ item.link }}" class="grid-item glass afix">
+        <div class="link-icon">{% include icon.liquid name="link_2" %}</div>
+    {% else %}
+        <div class="grid-item glass">
+    {% endif %}
+    <h3 class="moamsans">
+        {% if item.icon %}
+            {% include icon.liquid name=item.icon %}
+        {% else %}
+            <img src="{{ item.image_url }}" alt="{{ item.image_alt }}">
+        {% endif %}
+        {{ item.title }}
+    </h3>
+    <p>{{ item.content }}</p>
+    {% if item.link %}
+        </a>
+    {% else %}
+        </div>
+    {% endif %}
+{% endfor %}

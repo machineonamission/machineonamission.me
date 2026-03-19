@@ -290,10 +290,10 @@ let pa = document.getElementById("pauseanimation")
 pa.addEventListener("click", () => {
     if (paused) {
         id = requestAnimationFrame(animate);
-        pa.innerHTML = "<img src='assets/pause.svg' class='icon' alt='⏸️'/> Pause Animation";
+        pa.innerHTML = "<span class='material-symbols-rounded'>pause</span> Pause Animation";
     } else {
         cancelAnimationFrame(id);
-        pa.innerHTML = "<img src='assets/play.svg' class='icon' alt='▶️'/> Play Animation";
+        pa.innerHTML = "<span class='material-symbols-rounded'>play_arrow</span> Play Animation";
     }
     paused = !paused;
 });

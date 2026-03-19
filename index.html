@@ -13,8 +13,8 @@ head: |
     <script src="index.js" type="module"></script>
 prepend: |
     <canvas id="animation"></canvas>
-    <button id="pauseanimation" type="button" class="btn btn-dark"><img src='assets/pause.svg' class='icon'
-                                                                        alt="⏸️"/> Pause Animation
+    <button id="pauseanimation" type="button" class="btn btn-dark">
+        <span class='material-symbols-rounded'>pause</span> Pause Animation
     </button>
 ---
 
@@ -42,57 +42,13 @@ prepend: |
     </div>
 </div>
 <div class="grid-container">
-    {% for item in site.data.me %}
-{% if item.link %}
-    <a href="{{ item.link }}" class="grid-item glass afix">
-        <div class="link-icon"><img src="assets/link.svg" alt="🔗"></div>
-        {% else %}
-        <div class="grid-item glass">
-            {% endif %}
-            <h3 class="moamsans">
-                {% if item.icon %}
-                    {% include icon.liquid name=item.icon %}
-                {% else %}
-                    <img src="{{ item.image_url }}" alt="{{ item.image_alt }}">
-                {% endif %}
-                {{ item.title }}
-            </h3>
-            <p>{{ item.content }}</p>
-            {% if item.link %}
-        </div>
-    </a>
-    {% else %}
-</div>
-{% endif %}
-{% endfor %}
+    {% include feed.liquid items=site.data.me %}
 </div>
 <div class="text-center">
     <div class="glass d-inline-block text-center px-4 py-2">
-        <h1 class="mb-0 moamsans fw-black"><img src="assets/rectangle-history.svg" class="icon" alt=""> Projects</h1>
+        <h1 class="mb-0 moamsans fw-black">{% include icon.liquid name="web_stories" %} Projects</h1>
     </div>
 </div>
 <div class="grid-container">
-    {% for item in site.data.projects %}
-{% if item.link %}
-    <a href="{{ item.link }}" class="grid-item glass afix">
-        <div class="link-icon"><img src="assets/link.svg" alt="🔗"></div>
-        {% else %}
-        <div class="grid-item glass">
-            {% endif %}
-            <h3 class="moamsans">
-                {% if item.icon %}
-                    {% include icon.liquid name=item.icon %}
-                {% else %}
-                    <img src="{{ item.image_url }}" alt="{{ item.image_alt }}">
-                {% endif %}
-                {{ item.title }}
-            </h3>
-            <p>{{ item.content }}</p>
-            {% if item.link %}
-        </div>
-    </a>
-    {% else %}
-</div>
-    {% endif %}
-{% endfor %}
+    {% include feed.liquid items=site.data.projects %}
 </div>

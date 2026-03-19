@@ -304,8 +304,8 @@ body {
     right: 1rem;
 }
 
-.link-icon img {
-    width: 1.5rem;
+.link-icon {
+    font-size: 1.5rem;
 }
 
 a.grid-item h3 {

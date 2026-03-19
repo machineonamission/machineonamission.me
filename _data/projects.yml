@@ -48,8 +48,7 @@
 
 - title: "Kyocera Printer Monitor"
   link: "https://github.com/machineonamission/kyocera-printer-monitor"
-  image_url: "assets/print.svg"
-  image_alt: "🖨️"
+  icon: "print"
   content: "A highly specialized program designed to make monitoring a fleet of Kyocera printers dead easy."
 
 - title: "Melody's Lamps"
@@ -96,8 +95,7 @@
 
 - title: "My Timezone"
   link: "mytimezone"
-  image_url: "assets/clock.svg"
-  image_alt: "🕗"
+  icon: "nest_clock_farsight_analog"
   content: "A simple webtool to quickly get your timezone."
 
 - title: "Voxcorder"

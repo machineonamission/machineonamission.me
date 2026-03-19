@@ -7,16 +7,14 @@
     (single-minded focus on projects that improve people's lives).
 
 - title: "Who am I?"
-  image_url: "assets/person-circle-question.svg"
-  image_alt: "🧍"
+  icon: "person_alert"
   content: >
     Hello! My name is Melody, and I am the developer behind this website and all 
     projects listed here. I've also gone by Rēticīvis/Reticivis, HexCodeFFF, Hex, and Hexbugman213. Contact me at 
     <a href='mailto:me@machineonamission.me'>me@machineonamission.me</a>.
 
 - title: "What is this site?"
-  image_url: "assets/globe-pointer.svg"
-  image_alt: "🌐"
+  icon: "language"
   content: >
     This website is a 1 page "portfolio"-type website to link all of my projects 
     back to 1 identity/page.
@@ -30,8 +28,7 @@
     in algebra, and an infinity symbol.
 
 - title: "What kind of projects do I do?"
-  image_url: "assets/rectangle-history.svg"
-  image_alt: "🗒️"
+  icon: "assignment_globe"
   content: >
     All of my projects follow a common theme: they solve problems that I have. I have a problem in my life or something
     I wish existed, so I make it myself and release it for free.
@@ -59,8 +56,7 @@
 
 - title: "MelBlog"
   link: "blog"
-  image_url: "assets/blog.svg"
-  image_alt: "📝"
+  icon: "rss_feed"
   content: >
     Come check out my blog where I post my ramblings, findings, things I find 
     interesting, and things I think the internet might find interesting or useful.
