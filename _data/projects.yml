@@ -40,6 +40,12 @@
   image_alt: "🔨"
   content: "A janky home-grown collection of various utility commands, primarily moderation, in a Discord bot."
 
+- title: "Auto Joy of Painting"
+  link: "https://github.com/machineonamission/auto-joyofpainting"
+  image_url: "assets/jop.png"
+  image_alt: "🎨"
+  content: "A pynput/pyautogui Python script to automatically paint dithered images into the \"Joy of Painting\" Minecraft mod"
+
 - title: "aidatasetfromvideo"
   link: "https://github.com/machineonamission/aidatasetfromvideo"
   image_url: "assets/aidfv.png"
