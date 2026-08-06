@@ -7,3 +7,5 @@ plugins:
   - jekyll-feed
 
 encoding: utf-8
+
+safe: false
